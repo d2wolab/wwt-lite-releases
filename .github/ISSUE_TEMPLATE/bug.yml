@@ -6,7 +6,6 @@ body:
     attributes:
       value: |
         Thanks for reporting. Please do not paste passwords, cookies, tokens or private page content.
-        한국어로 써도 괜찮습니다.
   - type: textarea
     id: what
     attributes:

@@ -9,6 +9,7 @@
 </p>
 
 <p align="center">
+  <a href="#why-browsertwin">Why</a> ·
   <a href="#install">Install</a> ·
   <a href="#try-it">Try it</a> ·
   <a href="#update">Update</a> ·
@@ -16,9 +17,9 @@
   <a href="#한국어">한국어</a>
 </p>
 
-<!-- DEMO GIF: add assets/demo.gif here when the demo recording is ready.
-<p align="center"><img src="assets/demo.gif" width="720" alt="An agent fills a form, a person takes over and edits, gives it back, and the agent saves"></p>
--->
+<!-- DEMO GIF: assets/demo.gif is drawn from the real bar and page display layer over a made-up shop page.
+     Replace it with a screen recording of a real Chrome window when one is ready. -->
+<p align="center"><img src="assets/demo.gif" width="900" alt="The agent searches a shop page, hands the window over at the sign-in step, the person signs in and presses Give back, and the agent goes on"></p>
 
 BrowserTwin gives Claude Code, Codex and other AI agents a real Chrome window on your computer, in its
 own profile. The command is `btwin`. You see everything the agent does, and a small bar on the window
@@ -29,6 +30,47 @@ lets you press **Take over**, do something yourself, then **Give back**.
 > This repository holds the downloads only (installers, install scripts, checksums). Source code is not published here.
 >
 > BrowserTwin was called **wwt-lite** (command `wwt-browser`) in 0.1.0-beta.1. The old command still works.
+
+## Why BrowserTwin
+
+### You and the agent take turns in one window
+
+Most of a task is the agent's to do. Some steps are yours: signing in, a human check, a code sent
+to your phone, a decision only you should make. BrowserTwin lets you pass the same window back and
+forth, without starting over.
+
+| ① The agent works | ② Your turn | ③ The agent goes on |
+|---|---|---|
+| <img src="assets/turn-1-working-en.png" width="280" alt="The agent reads a shop's results; the bar at the bottom shows Take over"> | <img src="assets/turn-2-your-turn-en.png" width="280" alt="A sign-in page; above the bar the agent asks the person to sign in and press Give back"> | <img src="assets/turn-3-back-en.png" width="280" alt="Signed in; the agent reads the member prices and posts a message on the bar"> |
+| You see every step. Press **Take over** at any time. | The agent hands you the window with a short note of what to do, and waits. | Press **Give back**. The agent picks up where it stopped. |
+
+- **Step in whenever you like.** Press **Take over** on the bar, or the shortcut (Ctrl+Shift+Y,
+  or Command+Shift+Y on macOS).
+- **The agent asks when it needs you.** At a sign-in, a human check, a verification code or a
+  decision, it gives you the window with a note such as "Please sign in, then press Give back."
+- **No fighting over the mouse.** While you have the window, the agent's page actions stop, and its
+  guide tells it never to take the window back on its own.
+- **It continues by itself.** When you press **Give back**, the agent is told and carries on. You
+  don't have to go back to the chat to say "done".
+- **The bar keeps you in the loop.** It shows what the agent is doing, its messages, and what it
+  asked you to do. You can also type a message to the agent there.
+
+### More reasons
+
+- **Your everyday Chrome stays yours.** It runs the Chrome you already have, in a separate profile.
+  Your normal profile, its cookies, history and saved passwords are never read or changed.
+- **Calm on websites.** It moves the mouse, scrolls and types at a human pace, leaves site
+  permissions at Chrome's defaults and does not solve CAPTCHAs; those are handed to you.
+- **Works with small, fast models.** Agents can read just the text or a list of items from a page
+  instead of a huge page dump, so low-cost models can do real tasks too.
+- **A menu bar / tray app** shows each agent task and whether it is **Working** or waiting for
+  **Your turn**, with **Give back** right there. The app is available in 12 languages.
+
+| Messages on the bar | Menu bar / tray app |
+|---|---|
+| <img src="assets/messages-en.png" width="420" alt="The bar's message card: the agent's request and its latest message, with a box to reply"> | <img src="assets/tray-en.png" width="260" alt="The tray app lists tasks: one waiting for you with Give back, two working"> |
+
+<sub>Pictures: the real bar and page display drawn over a made-up shop page.</sub>
 
 ## Install
 
@@ -95,20 +137,6 @@ Check the install from a terminal:
 btwin --version
 btwin skill
 ```
-
-## Why BrowserTwin
-
-- **You and the agent share one window.** The agent works; you can step in at any moment with
-  **Take over**, and the agent waits until you press **Give back**. When it reaches a sign-in or a
-  step only you should do, it hands the window to you.
-- **Your everyday Chrome stays yours.** It runs the Chrome you already have, in a separate profile.
-  Your normal profile, its cookies, history and saved passwords are never read or changed.
-- **Calm on websites.** It moves the mouse, scrolls and types at a human pace, leaves site
-  permissions at Chrome's defaults and does not solve CAPTCHAs; those are handed to you.
-- **Works with small, fast models.** Agents can read just the text or a list of items from a page
-  instead of a huge page dump, so low-cost models can do real tasks too.
-- **A menu bar / tray app** shows each agent window live and whether it is **Working**, waiting for
-  **Your turn**, or in **Manual** mode. The app is available in 12 languages.
 
 ## Sign in to sites
 
@@ -278,6 +306,36 @@ yourself. See [Privacy](PRIVACY.md).
 > **상태:** 공개 베타입니다([최신 릴리스](https://github.com/d2wolab/wwt-lite-releases/releases/latest)). 바뀔 수 있으니 문제가 있으면 [이슈](https://github.com/d2wolab/wwt-lite-releases/issues)로 알려 주세요.
 > 0.1.0-beta.1 때 이름은 **wwt-lite**(명령 `wwt-browser`)였습니다. 옛 명령도 그대로 됩니다.
 
+### 왜 BrowserTwin인가
+
+#### 에이전트와 내가 한 창을 번갈아 씁니다
+
+일은 대부분 에이전트가 합니다. 로그인, 사람 확인, 휴대폰으로 온 인증 코드, 내가 정해야 할 일처럼 내 몫인 단계도 있습니다. BrowserTwin에서는 같은 창을 주고받으면서 처음부터 다시 하지 않고 이어 갑니다.
+
+| ① 에이전트가 일함 | ② 내 차례 | ③ 에이전트가 이어 감 |
+|---|---|---|
+| <img src="assets/turn-1-working-ko.png" width="280" alt="에이전트가 상점 검색 결과를 읽는 중이고, 아래 막대에 직접 하기가 보임"> | <img src="assets/turn-2-your-turn-ko.png" width="280" alt="로그인 화면. 막대 위에 에이전트가 로그인한 뒤 돌려주기를 눌러 달라고 부탁함"> | <img src="assets/turn-3-back-ko.png" width="280" alt="로그인된 뒤 에이전트가 회원가를 읽고 막대에 메시지를 남김"> |
+| 모든 단계를 지켜봅니다. 언제든 **직접 하기**를 누를 수 있습니다. | 에이전트가 할 일을 짧게 적어 창을 넘기고 기다립니다. | **돌려주기**를 누르면 에이전트가 멈춘 자리에서 이어 갑니다. |
+
+- **언제든 끼어듭니다.** 막대의 **직접 하기**를 누르거나 단축키(Ctrl+Shift+Y, 맥은 Command+Shift+Y)를 씁니다.
+- **필요할 때 에이전트가 먼저 부탁합니다.** 로그인, 사람 확인, 인증 코드, 내가 정할 일에서 "로그인한 뒤 돌려주기를 눌러 주세요" 같은 부탁과 함께 창을 넘깁니다.
+- **마우스를 두고 다투지 않습니다.** 내가 창을 잡고 있는 동안 에이전트의 페이지 조작은 멈춥니다. 에이전트 안내서에는 창을 마음대로 다시 가져가지 말라고 적혀 있습니다.
+- **알아서 이어 갑니다.** **돌려주기**를 누르면 에이전트가 알아채고 계속합니다. 대화창에 돌아가 "다 했어"라고 쓸 필요가 없습니다.
+- **막대에서 다 보입니다.** 에이전트가 하는 일, 에이전트의 메시지, "에이전트가 부탁한 일"이 막대에 뜹니다. 막대에서 에이전트에게 메시지를 쓸 수도 있습니다.
+
+#### 그 밖의 장점
+
+- **평소 쓰는 Chrome은 그대로입니다.** 이미 설치된 Chrome을 전용 프로필로 띄웁니다. 평소 프로필의 쿠키·기록·저장된 비밀번호는 읽지도 바꾸지도 않습니다.
+- **사이트에서 조용하게 움직입니다.** 사람 속도로 마우스·스크롤·입력을 하고, 사이트 권한은 Chrome 기본값 그대로 둡니다. CAPTCHA는 풀지 않고 사람에게 넘깁니다.
+- **작고 빠른 모델로도 됩니다.** 페이지 전체 대신 필요한 글자나 목록만 읽을 수 있어서 저렴한 모델도 실제 작업을 해냅니다.
+- **메뉴 막대(트레이) 앱**에서 작업마다 일하는 중인지 내 차례인지 보고, 바로 **돌려주기**를 누를 수 있습니다. 화면은 12개 언어를 지원합니다.
+
+| 막대의 메시지 | 메뉴 막대(트레이) 앱 |
+|---|---|
+| <img src="assets/messages-ko.png" width="420" alt="막대의 메시지 칸: 에이전트가 부탁한 일과 최근 메시지, 답장 칸"> | <img src="assets/tray-ko.png" width="260" alt="트레이 앱 목록: 내 차례인 작업 하나와 돌려주기 버튼, 일하는 중인 작업 둘"> |
+
+<sub>그림: 실제 막대와 페이지 표시를 가상의 상점 페이지 위에 그린 것입니다.</sub>
+
 ### 설치
 
 명령 한 줄이면 됩니다. 파일을 직접 받을 필요가 없습니다.
@@ -324,14 +382,6 @@ btwin으로 http://localhost:3000 회원가입 화면을 열어서 빈 칸 제�
 ```
 
 설치 확인: 터미널에서 `btwin --version`, `btwin skill`.
-
-### 왜 BrowserTwin인가
-
-- **사람과 에이전트가 한 창을 같이 씁니다.** 언제든 **직접 하기**로 끼어들 수 있고, **돌려주기**를 누를 때까지 에이전트는 기다립니다. 로그인처럼 사람이 해야 할 단계에서는 에이전트가 창을 넘겨줍니다.
-- **평소 쓰는 Chrome은 그대로입니다.** 이미 설치된 Chrome을 전용 프로필로 띄웁니다. 평소 프로필의 쿠키·기록·저장된 비밀번호는 읽지도 바꾸지도 않습니다.
-- **사이트에서 조용하게 움직입니다.** 사람 속도로 마우스·스크롤·입력을 하고, 사이트 권한은 Chrome 기본값 그대로 둡니다. CAPTCHA는 풀지 않고 사람에게 넘깁니다.
-- **작고 빠른 모델로도 됩니다.** 페이지 전체 대신 필요한 글자나 목록만 읽을 수 있어서 저렴한 모델도 실제 작업을 해냅니다.
-- **메뉴 막대(트레이) 앱**에서 에이전트 창을 실시간으로 보고, 작업 중인지, 내 차례인지, 직접 조작 중인지 알 수 있습니다. 화면은 12개 언어를 지원합니다.
 
 ### 사이트 로그인
 

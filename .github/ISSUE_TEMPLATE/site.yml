@@ -30,12 +30,12 @@ body:
         - label: The site showed a block page, "unusual traffic" or a verification check
         - label: A click or typing did not work
         - label: The page snapshot or text read was wrong or empty
-        - label: It works in my normal Chrome but not in wwt-lite
+        - label: It works in my normal Chrome but not in BrowserTwin
   - type: input
     id: version
     attributes:
-      label: wwt-lite version
-      description: Output of `wwt-browser --version`
+      label: BrowserTwin version
+      description: Output of `btwin --version`
     validations:
       required: true
   - type: dropdown

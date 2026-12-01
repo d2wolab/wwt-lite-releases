@@ -1,5 +1,5 @@
 name: Bug report
-description: Something in wwt-lite does not work as expected.
+description: Something in BrowserTwin does not work as expected.
 labels: [bug]
 body:
   - type: markdown
@@ -24,8 +24,8 @@ body:
   - type: input
     id: version
     attributes:
-      label: wwt-lite version
-      description: Output of `wwt-browser --version`
+      label: BrowserTwin version
+      description: Output of `btwin --version`
     validations:
       required: true
   - type: dropdown

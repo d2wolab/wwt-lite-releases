@@ -1,6 +1,6 @@
 # Security
 
-## What wwt-lite does and does not do
+## What BrowserTwin does and does not do
 
 - Runs only on your computer. The engine talks to Chrome over a local pipe, not a network port.
 - Uses its own Chrome profile. Your normal Chrome profile, its cookies and its saved passwords are never read or changed.

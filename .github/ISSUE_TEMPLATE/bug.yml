@@ -1,12 +1,11 @@
 name: Bug report
-description: Something in wwt-lite does not work as expected.
+description: Something in BrowserTwin does not work as expected.
 labels: [bug]
 body:
   - type: markdown
     attributes:
       value: |
         Thanks for reporting. Please do not paste passwords, cookies, tokens or private page content.
-        한국어로 써도 괜찮습니다.
   - type: textarea
     id: what
     attributes:
@@ -24,8 +23,8 @@ body:
   - type: input
     id: version
     attributes:
-      label: wwt-lite version
-      description: Output of `wwt-browser --version`
+      label: BrowserTwin version
+      description: Output of `btwin --version`
     validations:
       required: true
   - type: dropdown

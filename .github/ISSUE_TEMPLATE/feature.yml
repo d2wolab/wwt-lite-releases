@@ -2,9 +2,6 @@ name: Feature request
 description: Suggest an idea or a missing capability.
 labels: [enhancement]
 body:
-  - type: markdown
-    attributes:
-      value: 한국어로 써도 괜찮습니다.
   - type: textarea
     id: problem
     attributes:

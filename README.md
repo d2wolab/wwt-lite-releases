@@ -26,7 +26,8 @@ lets you press **Take over**, do something yourself, then **Give back**.
 
 > **Status:** public beta, [latest release](https://github.com/d2wolab/wwt-lite-releases/releases/latest).
 > Things may still change; please [report issues](https://github.com/d2wolab/wwt-lite-releases/issues).
-> This repository holds the downloads only (installers, install scripts, checksums). Source code is not published here.
+> This repository holds the downloads (installers, install scripts, checksums). The source code is at
+> [d2wolab/browsertwin](https://github.com/d2wolab/browsertwin).
 >
 > BrowserTwin was called **wwt-lite** (command `wwt-browser`) in 0.1.0-beta.1. The old command still works.
 
@@ -269,7 +270,10 @@ yourself. You can also sign in once ahead of time with `btwin setup`; that sign-
 BrowserTwin's own profile on your computer.
 
 **Is it free?**
-Yes. The [license](LICENSE.md) lets you use it free of charge, for personal or commercial work.
+Yes. From 0.1.0-beta.8 BrowserTwin is free software under the [GNU AGPL-3.0](LICENSE): use it at
+home or at work, for any purpose, at no cost. The source is at
+[d2wolab/browsertwin](https://github.com/d2wolab/browsertwin). If you want to ship BrowserTwin inside
+a product without publishing your source under the AGPL, see [COMMERCIAL.md](COMMERCIAL.md).
 
 **Windows shows a warning about an unknown publisher.**
 Windows builds are not code-signed yet, so Windows or antivirus tools may warn about them. The
@@ -290,6 +294,10 @@ yourself. See [Privacy](PRIVACY.md).
 
 ## License, security and privacy
 
-- [License (EULA)](LICENSE.md): free to use; no modification, reverse engineering or redistribution.
+- [License](LICENSE): GNU AGPL-3.0 (from 0.1.0-beta.8). Source: [d2wolab/browsertwin](https://github.com/d2wolab/browsertwin).
+  Earlier versions: [their End User License Agreement](LICENSE-0.1.0-beta.7.md).
+- [Commercial license](COMMERCIAL.md): for embedding BrowserTwin in closed-source products.
+- [Trademarks](TRADEMARKS.md): the BrowserTwin™ name and logo are not covered by the code license.
+- [Acceptable use](ACCEPTABLE_USE.md): you are responsible for what you and your agents do.
 - [Security](SECURITY.md): what BrowserTwin does and does not do, and how to report a vulnerability.
 - [Privacy](PRIVACY.md): no telemetry; everything stays on your computer.

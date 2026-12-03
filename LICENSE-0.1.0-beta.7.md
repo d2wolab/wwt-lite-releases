@@ -1,3 +1,8 @@
+> This is the End User License Agreement under which BrowserTwin **0.1.0-beta.1 to 0.1.0-beta.7**
+> were distributed. From **0.1.0-beta.8**, BrowserTwin is licensed under the GNU AGPL-3.0
+> (see [LICENSE](LICENSE)), with a commercial license available (see [COMMERCIAL.md](COMMERCIAL.md)).
+> The source code is at https://github.com/d2wolab/browsertwin.
+
 # BrowserTwin End User License Agreement
 
 Copyright (c) 2026 d2wolab. All rights reserved.
